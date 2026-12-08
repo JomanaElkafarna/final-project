@@ -198,7 +198,7 @@ def agent_reply(message: str, history: Optional[List[tuple[str, str]]] = None) -
 
     try:
         # Allow up to 3 tool-calling rounds per user message
-        for _ in range(3):
+        for _ in range(5):
             payload = {
                 "model": model,
                 "messages": messages,
