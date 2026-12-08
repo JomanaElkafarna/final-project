@@ -1,7 +1,7 @@
 import streamlit as st
 
 import db
-import fake_agent as agent  # later: import agent
+import agent
 
 db.init_db()
 
@@ -19,7 +19,7 @@ for role, text in st.session_state.history:
 msg = st.chat_input("e.g. I spent 50 on food today")
 if msg:
     st.session_state.history.append(("user", msg))
-    result = agent.agent_reply(msg, [])
+    result = agent.agent_reply(msg, st.session_state.history[:-1])
     st.session_state.history.append(("assistant", result["text"]))
     st.session_state.pending_delete = result["pending_delete"]
     st.rerun()
