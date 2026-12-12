@@ -1,6 +1,6 @@
 # Architecture
 
-
+```mermaid
 flowchart LR
     U["User"] --> UI["Streamlit interface (app.py)"]
     UI -->|"message and history"| A["Agent loop (agent.py)"]
@@ -14,7 +14,7 @@ flowchart LR
     DE -->|"pending confirmation"| UI
     UI -->|"Confirm button"| DB
     A -->|"final text"| UI
-
+```
 
 ## How one request flows
 
