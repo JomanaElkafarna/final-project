@@ -37,3 +37,12 @@ One user, one currency, six fixed categories, no editing of expenses, amounts st
 ## Contributions
 
 See [docs/contributions.md](docs/contributions.md).
+
+## AI Assistance
+
+We used AI tools during this project:
+
+- **Claude (Anthropic)** helped with brainstorming the idea, planning the work split, explaining concepts, and drafting and reviewing code, documentation, and test cases for the data layer, tools, UI, and tests.
+- The agent itself calls an LLM through an OpenAI-compatible API (configured in `.env`).
+
+We read, ran, and tested the code ourselves (12 pytest tests and 9 application test cases), and we are responsible for the final project. The API key is never stored in the repository.
